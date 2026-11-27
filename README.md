@@ -34,7 +34,7 @@ Sistema de gestión para gimnasios de barrio: socios, membresías, pagos, rutina
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
 </p>
 
-| | |
+| Recurso | Link |
 |---|---|
 | 🌐 **Demo en vivo** | [mi-app-mu-livid.vercel.app](https://mi-app-mu-livid.vercel.app) |
 | 💻 **Código** | [MariaJulieta-del/mi-app](https://github.com/MariaJulieta-del/mi-app) |
